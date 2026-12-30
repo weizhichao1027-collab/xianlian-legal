@@ -1,80 +1,79 @@
 {
-  "updated": "2026-10-28",
-  "version": "1.5",
-  "releaseBuild": "11",
-  "sourceNote": "Version 1.5 reuses six ordinary iPhone captures from 2026-10-21; these were not recaptured. New Duo practice capture is dated 2026-10-26, rotated clockwise 90 degrees for upright reading and resized only. Progress and audio include demo data and synthetic samples, not learning outcomes. growth.webp preserves its historical URL.",
+  "updated": "2026-12-30",
+  "version": "1.6",
+  "releaseBuild": "14",
+  "sourceNote": "Version 1.6 uses the 12-28 seven-frame store captures (zh-Hans, iPhone 6.9) for six pages and the Duo open-state capture for duo-practice.webp (rotated clockwise 90 degrees for upright reading, resized only); growth.webp keeps its historical URL and now shows the recording-compare page. Progress and audio include demo data and synthetic samples, not learning outcomes.",
   "images": [
     {
       "file": "assets/today.webp",
-      "source": "AppStore/Screenshots/Editable/Multilingual-2026-10-22/captures/zh-Hans/iPhone/01-today.png",
-      "sourceSHA256": "71d5463e58fa41782bbfebdba6f78d500ffb2ec72ba924d5939cbc8a5c0c5aa0",
-      "sha256": "ab256ca42a15513ca719e5ddc6b1bb48d60c5e20081e342efe9ddde70d292ed1",
+      "source": "AppStore/Screenshots/Editable/FeatureSet-2026-12-28/AppStore/Screenshots/Localized/简体中文/iPhone-6.9/01-today.png",
+      "sourceSHA256": "3fa705ecdf66f79be130bdbf80537b1657efa3360b70cede276b9948558d4f0f",
+      "sha256": "57016b6f6ae2266c11514d6f4506a5089ab9bca897fc46df86cc0bae24c68336",
       "width": 660,
       "height": 1434,
-      "bytes": 44428
+      "bytes": 45930
     },
     {
       "file": "assets/course.webp",
-      "source": "AppStore/Screenshots/Editable/Multilingual-2026-10-22/captures/zh-Hans/iPhone/02-course.png",
-      "sourceSHA256": "4a792c9cac3d960b7cd8582e19bdae975f46bcd9b523bb105e1034f1045dca5d",
-      "sha256": "35760a7313fbcd5c146ea4c730f998165167de45585054c7cc030bb50cc925b1",
+      "source": "AppStore/Screenshots/Editable/FeatureSet-2026-12-28/AppStore/Screenshots/Localized/简体中文/iPhone-6.9/06-course.png",
+      "sourceSHA256": "64fef5a5c802e36185dbdc2cb9779d7b5a01edbf2233c32b28950542735bf409",
+      "sha256": "a395a65ac005f439d81801701f48bfff6ddd49018abf5fadf6074aab9f96c521",
       "width": 660,
       "height": 1434,
-      "bytes": 42450
+      "bytes": 51480
     },
     {
       "file": "assets/feedback.webp",
-      "source": "AppStore/Screenshots/Editable/Multilingual-2026-10-22/captures/zh-Hans/iPhone/03-feedback.png",
-      "sourceSHA256": "83089cb4101bdb9bf29fab67d8c0818647f4f2c3b5a1ad264f214fc5729185f6",
-      "sha256": "b21ae91e1e92e3696839e21ea9ce1d785835c0cc0ea2befe534a9936f8d39f46",
+      "source": "AppStore/Screenshots/Editable/FeatureSet-2026-12-28/AppStore/Screenshots/Localized/简体中文/iPhone-6.9/03-feedback.png",
+      "sourceSHA256": "cc238c3b0c6eadca978afefaa89a0003fdeb5106ab56f5dc6b7e7052c8617569",
+      "sha256": "4bdcc24e08643d7ead65eb000e037b0208109d893083913de974b138cede1b59",
       "width": 660,
       "height": 1434,
-      "bytes": 54086
+      "bytes": 49950
     },
     {
       "file": "assets/sheet-reader.webp",
-      "source": "AppStore/Screenshots/Editable/Multilingual-2026-10-22/captures/zh-Hans/iPhone/04-song-practice.png",
-      "sourceSHA256": "61d305bfc3356f3f20a2673c5e0758ae7297332762dd260258b3d1be4d3d6321",
-      "sha256": "6ba7d137f82c00447d18c1651ec923c151dca2e343c6943c8db67d42f56cc52a",
+      "source": "AppStore/Screenshots/Editable/FeatureSet-2026-12-28/AppStore/Screenshots/Localized/简体中文/iPhone-6.9/02-song-practice.png",
+      "sourceSHA256": "a9ba44c12ffc74d31c85bdd11bf88ff8cfeb31fc1f8a590006ab7abd7b6c1ffe",
+      "sha256": "e12c99ac88d83d990e6b5067b6857f7ef50743fb562e0f3dbfbe9164de243b39",
       "width": 660,
       "height": 1434,
-      "bytes": 30608
+      "bytes": 27396
     },
     {
       "file": "assets/growth.webp",
-      "source": "AppStore/Screenshots/Editable/Multilingual-2026-10-22/captures/zh-Hans/iPhone/05-recording-compare.png",
-      "sourceSHA256": "85c5cf95bb6afb1a9d9d76480a0f2b1c1ff9b1fc06eb9f2cd29cab916a53ee74",
-      "sha256": "974f167f453048f94274a8b51fe8ab4629cfd804bbeee235bdbbf35fa1e901da",
+      "source": "AppStore/Screenshots/Editable/FeatureSet-2026-12-28/AppStore/Screenshots/Localized/简体中文/iPhone-6.9/04-recording-compare.png",
+      "sourceSHA256": "3b1c6765856301180ca222104f5f65f5f925ae415b7f45b4e3e31c042a5a3a35",
+      "sha256": "e729628a2d446adc6d5187aa9dc43cbd015e6837eeeb2e921c3c4e24619de3cd",
       "width": 660,
       "height": 1434,
-      "bytes": 29564
+      "bytes": 39898
     },
     {
       "file": "assets/tuner.webp",
-      "source": "AppStore/Screenshots/Editable/Multilingual-2026-10-22/captures/zh-Hans/iPhone/06-tuner.png",
-      "sourceSHA256": "c74e5eed46afbb5ce866322c759f5800a9adbe5d2b90bf23a29e375e3ef1c938",
-      "sha256": "0e3bad809499227b844d97479304400396e3cb533354506082af52bc07f5bf3d",
+      "source": "AppStore/Screenshots/Editable/FeatureSet-2026-12-28/AppStore/Screenshots/Localized/简体中文/iPhone-6.9/05-tuner.png",
+      "sourceSHA256": "4c9d3617c5d5cdf9fa4a03f17995b9b7f24fc30a142651d5bc659482433da15a",
+      "sha256": "fee7074d7d1effd4ba9bd582d3a02f711c4ceca923ee3eaa638b57a33896caaf",
       "width": 660,
       "height": 1434,
-      "bytes": 28782
+      "bytes": 26332
     },
     {
       "file": "assets/duo-practice.webp",
-      "source": "AppStore/Screenshots/Editable/Duo-13Languages-2026-10-26/captures/zh-Hans/iPhone-Duo/04-song-practice.png",
-      "sourceSHA256": "0ffb4c1831d77eb580427cf079eb1ba8cb12b25d565cfa912e4fee6ab616342a",
-      "sha256": "fe99cd39686a7257b0d7dc455c4fc77e2b108c4edd09f669a42595d9bc16a5bb",
+      "source": "AppStore/Screenshots/Editable/FeatureSet-2026-12-28/AppStore/Screenshots/Localized/简体中文/Duo/02-song-practice.png",
+      "sourceSHA256": "2f72c24abb47dc7bb9cdc5a72a39072675c8d399114e3bf4d8fc8051a88f0c5b",
+      "sha256": "afc349b98a157c988d6c7ea10362b955c94d98ffdbf843cba9bae4c456036f98",
       "width": 1200,
-      "height": 844,
-      "bytes": 32832,
-      "transform": "rotate clockwise 90 degrees; resize 2852×2006 to 1200×844; WebP quality 86; no UI retouching"
+      "height": 845,
+      "bytes": 29160
     }
   ],
   "socialCover": {
     "file": "assets/og-cover.png",
     "source": "og-card.html + og-card.css + assets/today.webp",
-    "sha256": "26890288c6cbdb0cf24bb9f8a4eadbfb5d32d0bbf47204ca7689502be870f549",
+    "sha256": "73ddc830bdd40b17cfdd78dd4e4e63d4e668dbe91c48dbad07e9c1852caed358",
     "width": 1200,
     "height": 630,
-    "note": "Rendered with installed Chrome from the 1.5 sharing-card template on 2026-10-28."
+    "note": "Rendered with installed Chrome from the updated sharing-card template on 2026-12-30 (1.6 assets)."
   }
 }

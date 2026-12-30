@@ -192,10 +192,10 @@ class PublishingRegressionTests(unittest.TestCase):
         self.assertFalse(stale_claims('旧版 1.3 的设置入口不同；从实际安装 1.3 起，使用统计默认关闭。'))
         self.assertFalse(stale_claims('历史说明：此前公开版本 1.3 曾提供该入口。'))
         self.assertFalse(stale_claims('历史说明：此前 1.4 候选版本使用相同的数据处理。'))
-        self.assertFalse(stale_claims('历史说明：1.5 / Build 11 等待审核。'))
+        self.assertFalse(stale_claims(f'历史说明：{VERSION} / Build 14 等待审核。'))
         self.assertTrue(stale_claims('当前公开版本：1.3。'))
         self.assertTrue(stale_claims('当前公开版本：1.4。'))
-        self.assertTrue(stale_claims('1.5 / Build 11 候选版本尚未上架。'))
+        self.assertTrue(stale_claims(f'{VERSION} / Build 14 候选版本尚未上架。'))
         self.assertTrue(stale_claims(f'{VERSION} 等待审核。'))
 
 

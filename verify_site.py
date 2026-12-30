@@ -19,7 +19,7 @@ from urllib.robotparser import RobotFileParser
 ROOT = Path(__file__).resolve().parent
 BASE = 'https://weizhichao1027-collab.github.io/xianlian-legal/'
 APP_STORE = 'https://apps.apple.com/cn/app/id6788635183'
-VERSION = '1.5'
+VERSION = '1.6'
 DEVELOPER = 'Shanghai Qishan Cultural Communication Co., Ltd.'
 SUPPORT_EMAIL = 'weizhichao1027@gmail.com'
 APP_LANGUAGES = {'zh-Hans', 'en', 'es', 'fr', 'de', 'ja', 'ko', 'pt-BR', 'ru', 'ar', 'hi', 'id', 'it'}
